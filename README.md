@@ -76,3 +76,7 @@ This project is part of my structured JavaScript learning journey, focused on de
 ## Author
 
 GitHub: [aledjan1](https://github.com/aledjan1)
+
+## Live Demo
+
+https://aledjan1.github.io/FizzBuzz-Generator/
