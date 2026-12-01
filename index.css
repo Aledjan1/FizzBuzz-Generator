@@ -1,0 +1,204 @@
+
+/* Общие настройки */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #e9e5df;
+    color: #514337;
+}
+
+/* Основной контейнер */
+
+.container {
+    width: 100%;
+    max-width: 460px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Заголовок и описание */
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+    color: #80776d;
+    margin-bottom: 25px;
+}
+
+/* Поле ввода */
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    font-size: 16px;
+    color: #514337;
+    border: 1px solid #d5cec5;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #806044;
+}
+
+/* Валидация */
+
+input.error {
+    border-color: #c0392b;
+}
+
+.error-message {
+    min-height: 18px;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #c0392b;
+}
+
+/* Общие настройки кнопок */
+
+button {
+    width: 100%;
+    padding: 13px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* Кнопка Generate */
+
+.generate-btn {
+    border: none;
+    background: #806044;
+    color: #ffffff;
+}
+
+.generate-btn:hover {
+    background: #694d35;
+}
+
+/* Контейнер результатов */
+
+.result {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-height: 350px;
+    overflow-y: auto;
+    margin: 20px 0;
+    padding: 5px;
+}
+
+/* Первоначальное сообщение */
+
+.empty-state {
+    grid-column: 1 / -1;
+    padding: 30px 15px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #80776d;
+    background: #f3f1ee;
+    border-radius: 10px;
+}
+
+/* Общий стиль элемента результата */
+
+.result-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 48px;
+    padding: 12px 5px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    background: #f3f1ee;
+    color: #514337;
+}
+
+/* Fizz */
+
+.result-item.fizz {
+    background: #dcebdd;
+    color: #376743;
+}
+
+/* Buzz */
+
+.result-item.buzz {
+    background: #f5e2c6;
+    color: #94621d;
+}
+
+/* FizzBuzz */
+
+.result-item.fizzbuzz {
+    background: #e5d8ed;
+    color: #76458c;
+}
+
+/* Кнопка Reset */
+
+.reset-btn {
+    background: transparent;
+    color: #806044;
+    border: 1px solid #d5cec5;
+}
+
+.reset-btn:hover {
+    background: #f3f1ee;
+}
+
+/* Адаптивность */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .result {
+        gap: 8px;
+    }
+
+    .result-item {
+        font-size: 13px;
+    }
+}
